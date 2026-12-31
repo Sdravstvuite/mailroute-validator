@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.mailroute-cache.json
+.mailroute-cache.json.tmp
+*.csv
+*.json
+!tests/fixtures/*.json
+*.log
+.env
+.env.*
+*.pem
+*.key

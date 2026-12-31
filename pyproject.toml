@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailroute-validator"
+version = "0.1.0"
+description = "Local, conservative Windows DNS and opt-in SMTP envelope diagnostics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Communications :: Email",
+    "Development Status :: 3 - Alpha",
+]
+
+[project.scripts]
+mailroute = "mailroute_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mailroute_validator*"]
