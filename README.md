@@ -5,6 +5,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white)](#requirements)
 [![Dependencies](https://img.shields.io/badge/Runtime%20dependencies-0-22A06B)](#requirements)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Tests](https://github.com/Sdravstvuite/mailroute-validator/actions/workflows/tests.yml/badge.svg)](https://github.com/Sdravstvuite/mailroute-validator/actions/workflows/tests.yml)
 
 Validate email **syntax and mail routing**, investigate SMTP responses, and process contact lists without sending a single message. MailRoute is a lightweight Python tool that uses Windows' configured DNS resolver, handles ambiguous network responses conservatively, and keeps validation data local.
@@ -154,3 +155,7 @@ Tests use mocks and temporary caches rather than querying real recipients. They 
 - [RFC 7505](https://www.rfc-editor.org/rfc/rfc7505) — Null MX
 - [IANA SMTP enhanced status codes](https://www.iana.org/assignments/smtp-enhanced-status-codes/smtp-enhanced-status-codes.xhtml)
 - [python-email-validator](https://github.com/JoshData/python-email-validator) and [dnspython](https://dnspython.readthedocs.io/en/latest/resolver-caching.html) — reference approaches to DNS checks and caching
+
+## License
+
+MailRoute Validator is released under the [MIT License](LICENSE).
